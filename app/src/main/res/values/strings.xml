@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Vanshavali</string>
+    <string name="tab_tree">Tree</string>
+    <string name="tab_find">Find &amp; Compare</string>
+    <string name="tab_sync">Sync &amp; Rules</string>
+    <string name="add_member">Add Member</string>
+    <string name="add_relative">Add Relative</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Vanshavali",
+  "description": "Interactive family hierarchy and kinship graph with Hinglish and English relation inference, JSON serialization, and Google Drive sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
